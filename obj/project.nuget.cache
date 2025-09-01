@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "LusrRVuoSn4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Abiel Moreno\\Proyectos progra 2\\Biblioteca\\Biblioteca.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Abiel Moreno\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.4\\microsoft.aspnetcore.openapi.9.0.4.nupkg.sha512",
+    "C:\\Users\\Abiel Moreno\\.nuget\\packages\\microsoft.openapi\\1.6.25\\microsoft.openapi.1.6.25.nupkg.sha512",
+    "C:\\Users\\Abiel Moreno\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\9.0.4\\swashbuckle.aspnetcore.swagger.9.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
